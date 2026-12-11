@@ -10,3 +10,4 @@
 - patch 15 — copernicium heimdall — pixel invaders
 - patch 16 — copernicium heimdall — pixel invaders
 - patch 17 — copernicium heimdall — pixel invaders
+- patch 18 — copernicium heimdall — pixel invaders
