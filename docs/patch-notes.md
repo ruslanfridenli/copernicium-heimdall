@@ -14,3 +14,4 @@
 - patch 19 — copernicium heimdall — pixel invaders
 - patch 20 — copernicium heimdall — pixel invaders
 - patch 21 — copernicium heimdall — pixel invaders
+- patch 22 — copernicium heimdall — pixel invaders
