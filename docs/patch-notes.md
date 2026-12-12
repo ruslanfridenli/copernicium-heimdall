@@ -118,3 +118,4 @@
 - patch 37 — copernicium heimdall — pixel invaders
 - patch 38 — copernicium heimdall — pixel invaders
 - patch 39 — copernicium heimdall — pixel invaders
+- patch 40 — copernicium heimdall — pixel invaders
