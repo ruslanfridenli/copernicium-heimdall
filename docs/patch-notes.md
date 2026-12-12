@@ -47,3 +47,4 @@
 - patch 3 — copernicium heimdall — pixel invaders
 - patch 4 — copernicium heimdall — pixel invaders
 - patch 5 — copernicium heimdall — pixel invaders
+- patch 6 — copernicium heimdall — pixel invaders
