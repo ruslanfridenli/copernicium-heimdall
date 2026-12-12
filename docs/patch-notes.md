@@ -111,3 +111,4 @@
 - patch 30 — copernicium heimdall — pixel invaders
 - patch 31 — copernicium heimdall — pixel invaders
 - patch 32 — copernicium heimdall — pixel invaders
+- patch 33 — copernicium heimdall — pixel invaders
