@@ -129,3 +129,4 @@
 - patch 48 — copernicium heimdall — pixel invaders
 - patch 54 — copernicium heimdall — pixel invaders
 - patch 55 — copernicium heimdall — pixel invaders
+- patch 56 — copernicium heimdall — pixel invaders
