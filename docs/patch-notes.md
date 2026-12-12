@@ -194,3 +194,4 @@
 - patch 40 — copernicium heimdall — pixel invaders
 - patch 41 — copernicium heimdall — pixel invaders
 - patch 42 — copernicium heimdall — pixel invaders
+- patch 43 — copernicium heimdall — pixel invaders
