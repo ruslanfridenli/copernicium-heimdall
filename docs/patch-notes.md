@@ -102,3 +102,4 @@
 - patch 21 — copernicium heimdall — pixel invaders
 - patch 22 — copernicium heimdall — pixel invaders
 - patch 23 — copernicium heimdall — pixel invaders
+- patch 24 — copernicium heimdall — pixel invaders
