@@ -109,3 +109,4 @@
 - patch 28 — copernicium heimdall — pixel invaders
 - patch 29 — copernicium heimdall — pixel invaders
 - patch 30 — copernicium heimdall — pixel invaders
+- patch 31 — copernicium heimdall — pixel invaders
