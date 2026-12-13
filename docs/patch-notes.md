@@ -496,3 +496,4 @@
 - patch 218 — copernicium heimdall — pixel invaders
 - patch 224 — copernicium heimdall — pixel invaders
 - patch 225 — copernicium heimdall — pixel invaders
+- patch 226 — copernicium heimdall — pixel invaders
