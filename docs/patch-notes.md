@@ -417,3 +417,4 @@
 - patch 129 — copernicium heimdall — pixel invaders
 - patch 130 — copernicium heimdall — pixel invaders
 - patch 131 — copernicium heimdall — pixel invaders
+- patch 132 — copernicium heimdall — pixel invaders
