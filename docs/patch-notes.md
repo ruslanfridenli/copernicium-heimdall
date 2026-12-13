@@ -508,3 +508,4 @@
 - patch 235 — copernicium heimdall — pixel invaders
 - patch 236 — copernicium heimdall — pixel invaders
 - patch 237 — copernicium heimdall — pixel invaders
+- patch 238 — copernicium heimdall — pixel invaders
