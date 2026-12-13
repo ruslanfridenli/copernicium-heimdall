@@ -469,3 +469,4 @@
 - patch 191 — copernicium heimdall — pixel invaders
 - patch 192 — copernicium heimdall — pixel invaders
 - patch 193 — copernicium heimdall — pixel invaders
+- patch 194 — copernicium heimdall — pixel invaders
