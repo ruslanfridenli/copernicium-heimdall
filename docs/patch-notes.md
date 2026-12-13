@@ -457,3 +457,4 @@
 - patch 174 — copernicium heimdall — pixel invaders
 - patch 175 — copernicium heimdall — pixel invaders
 - patch 176 — copernicium heimdall — pixel invaders
+- patch 182 — copernicium heimdall — pixel invaders
