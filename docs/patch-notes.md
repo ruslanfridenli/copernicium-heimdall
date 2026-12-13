@@ -500,3 +500,4 @@
 - patch 227 — copernicium heimdall — pixel invaders
 - patch 228 — copernicium heimdall — pixel invaders
 - patch 229 — copernicium heimdall — pixel invaders
+- patch 230 — copernicium heimdall — pixel invaders
