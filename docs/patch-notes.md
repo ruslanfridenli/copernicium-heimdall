@@ -523,3 +523,4 @@
 - patch 250 — copernicium heimdall — pixel invaders
 - patch 251 — copernicium heimdall — pixel invaders
 - patch 252 — copernicium heimdall — pixel invaders
+- patch 253 — copernicium heimdall — pixel invaders
