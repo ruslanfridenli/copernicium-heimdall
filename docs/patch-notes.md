@@ -434,3 +434,4 @@
 - patch 151 — copernicium heimdall — pixel invaders
 - patch 152 — copernicium heimdall — pixel invaders
 - patch 153 — copernicium heimdall — pixel invaders
+- patch 154 — copernicium heimdall — pixel invaders
