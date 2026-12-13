@@ -481,3 +481,4 @@
 - patch 203 — copernicium heimdall — pixel invaders
 - patch 204 — copernicium heimdall — pixel invaders
 - patch 205 — copernicium heimdall — pixel invaders
+- patch 206 — copernicium heimdall — pixel invaders
