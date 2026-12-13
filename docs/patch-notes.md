@@ -276,3 +276,4 @@
 - patch 67 — copernicium heimdall — pixel invaders
 - patch 68 — copernicium heimdall — pixel invaders
 - patch 69 — copernicium heimdall — pixel invaders
+- patch 70 — copernicium heimdall — pixel invaders
