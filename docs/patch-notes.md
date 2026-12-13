@@ -380,3 +380,4 @@
 - patch 85 — copernicium heimdall — pixel invaders
 - patch 86 — copernicium heimdall — pixel invaders
 - patch 87 — copernicium heimdall — pixel invaders
+- patch 89 — copernicium heimdall — pixel invaders
