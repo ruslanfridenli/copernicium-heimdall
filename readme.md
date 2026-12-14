@@ -1,6 +1,6 @@
-# copernicium heimdall — pixel invaders
+# Copernicium Heimdall — Pixel Invaders
 
-a pixel-art space invaders: 12 columns × 3 rows of marching invaders, dodge enemy fire, clear waves — with keyboard, touch and click controls and persistent high score.
+A pixel-art space invaders: 12 columns × 3 rows of marching invaders, dodge enemy fire, clear waves — with keyboard, touch and click controls and persistent high score.
 
 <div align="center">
 
@@ -8,13 +8,13 @@ a pixel-art space invaders: 12 columns × 3 rows of marching invaders, dodge ene
 ![stack](https://img.shields.io/badge/stack-html%2Fcss%2Fjs%20%2B%20typescript-orange)
 ![pages](https://img.shields.io/badge/github%20pages-live-brightgreen)
 
-**[live demo](https://ruslanfridenli.github.io/copernicium-heimdall/)** · **[deutsch ↓](#-deutsch)**
+**[Live Demo](https://ruslanfridenli.github.io/copernicium-heimdall/)** · **[Deutsch ↓](#-deutsch)**
 
 </div>
 
 ---
 
-## screenshots
+## Screenshots
 
 ![desktop-main.png](docs/screenshots/desktop-main.png)
 
@@ -22,16 +22,16 @@ a pixel-art space invaders: 12 columns × 3 rows of marching invaders, dodge ene
 
 ![mobile-main.png](docs/screenshots/mobile-main.png)
 
-## features
+## Features
 
 - 12×3 invader armada
-- progressive waves with faster marches
-- player shots, enemy fire and collision
-- keyboard, touch-drag and tap-to-fire
-- persistent best score
-- english/german interface
+- Progressive waves with faster marches
+- Player shots, enemy fire and collision
+- Keyboard, touch-drag and tap-to-fire
+- Persistent best score
+- English/German interface
 
-## local development
+## Local development
 
 ```bash
 git clone https://github.com/ruslanfridenli/copernicium-heimdall.git
@@ -40,26 +40,26 @@ cd copernicium-heimdall
 npx serve .
 ```
 
-no build step, no dependencies — pure static site.
+No build step, no dependencies — pure static site.
 
 ---
 
-## 🇩🇪 deutsch
+## 🇩🇪 Deutsch
 
-### copernicium heimdall — pixel-invader
+### Copernicium Heimdall — Pixel-Invader
 
-ein pixel-art-space-invaders: 12 spalten × 3 reihen marschierender aliens, feindbeschuss ausweichen, wellen.clearen — mit tastatur, touch und klick-steuerung.
+Ein Pixel-Art-Space-Invaders: 12 Spalten × 3 Reihen marschierender Aliens, Feindbeschuss ausweichen, Wellen.clearen — mit Tastatur, Touch und Klick-Steuerung.
 
-### funktionen
+### Funktionen
 
-- 12×3 alien-armada
-- progressive wellen mit schnellerem marsch
-- spielerschüsse, feindfeuer und kollisionen
-- tastatur, touch-ziehen und tippen zum feuern
-- gespeicherter highscore
-- englische/deutsche oberfläche
+- 12×3 Alien-Armada
+- Progressive Wellen mit schnellerem Marsch
+- Spielerschüsse, Feindfeuer und Kollisionen
+- Tastatur, Touch-Ziehen und Tippen zum Feuern
+- Gespeicherter Highscore
+- Englische/deutsche Oberfläche
 
-### lokale entwicklung
+### Lokale Entwicklung
 
 ```bash
 git clone https://github.com/ruslanfridenli/copernicium-heimdall.git
@@ -67,14 +67,18 @@ cd copernicium-heimdall
 npx serve .
 ```
 
-reine statische seite — kein build-schritt, keine abhängigkeiten.
+Reine statische Seite — kein Build-Schritt, keine Abhängigkeiten.
 
 ---
 
-## ☕ support / unterstützen
+## ☕ Support / Unterstützen
 
-- solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
+Wenn dir diese Website beim Lernen hilft, würde mir eine Spende sehr viel bedeuten und dabei helfen, sie weiterzuentwickeln. Alternativ kannst du das Projekt mit einem Stern im github repo unterstützen. Vielen Dank!
+
+- Solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
+- Ethereum: `0x9c4fE1B2e9a1A9c22312c8296BB088Ca0e8F1B4e`
+- Bitcoin: `bc1p2jltk9ya9kyzv35d8kxn7mmg9jqkx66cqtgzqwe75zlr4v9jk4hsv468q7`
 
 ---
 
-made with care. feedback welcome via issues.
+Made with care. Feedback welcome via issues.
