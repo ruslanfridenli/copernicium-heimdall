@@ -594,3 +594,4 @@
 - patch 12 — copernicium heimdall — pixel invaders
 - patch 13 — copernicium heimdall — pixel invaders
 - patch 14 — copernicium heimdall — pixel invaders
+- patch 15 — copernicium heimdall — pixel invaders
