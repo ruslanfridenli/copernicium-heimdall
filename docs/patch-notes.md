@@ -588,3 +588,4 @@
 - patch 6 — copernicium heimdall — pixel invaders
 - patch 7 — copernicium heimdall — pixel invaders
 - patch 8 — copernicium heimdall — pixel invaders
+- patch 9 — copernicium heimdall — pixel invaders
