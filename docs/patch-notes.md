@@ -793,3 +793,4 @@
 - patch 74 — copernicium heimdall — pixel invaders
 - patch 75 — copernicium heimdall — pixel invaders
 - patch 76 — copernicium heimdall — pixel invaders
+- patch 77 — copernicium heimdall — pixel invaders
