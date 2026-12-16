@@ -797,3 +797,4 @@
 - patch 78 — copernicium heimdall — pixel invaders
 - patch 79 — copernicium heimdall — pixel invaders
 - patch 80 — copernicium heimdall — pixel invaders
+- patch 82 — copernicium heimdall — pixel invaders
