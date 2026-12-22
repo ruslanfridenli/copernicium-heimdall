@@ -844,3 +844,4 @@
 - patch 45 — copernicium heimdall — pixel invaders
 - patch 46 — copernicium heimdall — pixel invaders
 - patch 1 — copernicium heimdall — pixel invaders
+- patch 2 — copernicium heimdall — pixel invaders
