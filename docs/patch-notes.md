@@ -999,3 +999,4 @@
 - patch 90 — copernicium heimdall — pixel invaders
 - patch 91 — copernicium heimdall — pixel invaders
 - patch 92 — copernicium heimdall — pixel invaders
+- patch 93 — copernicium heimdall — pixel invaders
