@@ -1012,3 +1012,4 @@
 - patch 103 — copernicium heimdall — pixel invaders
 - patch 104 — copernicium heimdall — pixel invaders
 - patch 105 — copernicium heimdall — pixel invaders
+- patch 106 — copernicium heimdall — pixel invaders
